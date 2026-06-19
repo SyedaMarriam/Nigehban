@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Nigehban</string>
+    <string name="default_server_ip">https://nigehban-backend.vercel.app</string>
 </resources>
